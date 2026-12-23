@@ -1,0 +1,121 @@
+[
+  {
+    "id": "284v-j9fz",
+    "title": "FY 2027 SNF VBP Facility-Level Dataset",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/b2e33a5bca66c63f954e9853e98c761a_1795025718/FY_2027_SNF_VBP_Facility_Performance.csv"
+  },
+  {
+    "id": "4pq5-n9py",
+    "title": "Provider Information",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/9922f04cf94ba3989edb593db05b27b8_1795025715/NH_ProviderInfo_Nov2026.csv"
+  },
+  {
+    "id": "5sqm-2qku",
+    "title": "Skilled Nursing Facility Quality Reporting Program - National Data",
+    "release": "2026-10-28",
+    "modified": "2026-10-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/dad8e7c28998b5c6417ad1023878a02c_1792181745/Skilled_Nursing_Facility_Quality_Reporting_Program_National_Data_Oct2026.csv"
+  },
+  {
+    "id": "djen-97ju",
+    "title": "MDS Quality Measures",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/adb5b91b9c0c0146f1b1fcfe2fd2060f_1795025713/NH_QualityMsr_MDS_Nov2026.csv"
+  },
+  {
+    "id": "fykj-qjee",
+    "title": "Skilled Nursing Facility Quality Reporting Program - Provider Data",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/06535d0137813f607eb49db7da860057_1795025716/Skilled_Nursing_Facility_Quality_Reporting_Program_Provider_Data_Nov2026.csv"
+  },
+  {
+    "id": "g6vv-u9sr",
+    "title": "Penalties",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/e071fabe5c22f8600fadb0e056f998b9_1795025715/NH_Penalties_Nov2026.csv"
+  },
+  {
+    "id": "hicp-9999",
+    "title": "State-Level Health Inspection Cut Points",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/8bef8c77e68dd315b9109bb8cb0ae4e0_1795025723/NH_HlthInspecCutpointsState_Nov2026.csv"
+  },
+  {
+    "id": "ifjz-ge4w",
+    "title": "Fire Safety Deficiencies",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/0001411ef4695994d165b35117cd14c3_1795025711/NH_FireSafetyCitations_Nov2026.csv"
+  },
+  {
+    "id": "ijh5-nb2v",
+    "title": "Medicare Claims Quality Measures",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/a506f85b7cb02a707477a544901e98b1_1795025713/NH_QualityMsr_Claims_Nov2026.csv"
+  },
+  {
+    "id": "qmdc-9999",
+    "title": "Nursing Home Data Collection Intervals",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/26a3b05404b700d56df799bcfed15b68_1795025722/NH_DataCollectionIntervals_Nov2026.csv"
+  },
+  {
+    "id": "r5ix-sfxw",
+    "title": "Health Deficiencies",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/605fbe37c48be0436ffe91deb5749b69_1795025712/NH_HealthCitations_Nov2026.csv"
+  },
+  {
+    "id": "svdt-c123",
+    "title": "Inspection Dates",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/aaebfd54e949dcca32d38317ef20a416_1795025723/NH_SurveyDates_Nov2026.csv"
+  },
+  {
+    "id": "tagd-9999",
+    "title": "Citation Code Look-up",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/040401738b7318e1ea47dfcfc1cee1d8_1795025723/NH_CitationDescriptions_Nov2026.csv"
+  },
+  {
+    "id": "tbry-pc2d",
+    "title": "Survey Summary",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/1c5bfba52ebfccc415e23281b158cd86_1795025717/NH_SurveySummary_Nov2026.csv"
+  },
+  {
+    "id": "ujcx-uaut",
+    "title": "FY 2027 SNF VBP Aggregate Performance",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/87c368baebd4e5c56ab26663eade54c0_1795025719/FY_2027_SNF_VBP_Aggregate_Performance.csv"
+  },
+  {
+    "id": "xcdc-v8bm",
+    "title": "State US Averages",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/3bd9173f7d1e1e3d9ebc7dc15a0c2a6f_1795025716/NH_StateUSAverages_Nov2026.csv"
+  },
+  {
+    "id": "y2hd-n93e",
+    "title": "Ownership",
+    "release": "2026-12-02",
+    "modified": "2026-11-01",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/9d2e0164af8e857f36b9289e121d2123_1795025714/NH_Ownership_Nov2026.csv"
+  }
+]
