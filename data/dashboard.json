@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": "141e613e1de969f0480aa9633882ca6759f407c0",
+  "revision": "d11e2831150144aecdcfacb789467245dd6c966e",
   "processed": "2026-11-01",
   "published": "2026-12-02",
   "providers": 14681,
@@ -21,6 +21,8 @@
     "audit.json.gz",
     "claims.json.gz",
     "cuts.json.gz",
+    "cycles0.json.gz",
+    "cycles1.json.gz",
     "health.json.gz",
     "history.json.gz",
     "historyPeriods.json.gz",
@@ -70,6 +72,9 @@
     "profile-7.json.gz",
     "profile-8.json.gz",
     "profile-9.json.gz",
+    "reports0.json.gz",
+    "reports1.json.gz",
+    "reports2.json.gz",
     "scores0.json.gz",
     "scores103.json.gz",
     "scores31.json.gz",
@@ -154,5 +159,7 @@
     "timeline-2024.json.gz",
     "timeline-2025.json.gz",
     "timeline-2026.json.gz"
-  ]
+  ],
+  "reportParts": 3,
+  "cycleParts": 2
 }
