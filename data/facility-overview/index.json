@@ -1,0 +1,272 @@
+{
+  "providers": 14681,
+  "revision": "8848eb65c8d18b94c0c4d9baab45a0fbe270bfb2",
+  "published": "2026-12-02",
+  "files": [
+    {
+      "state": "RI",
+      "file": "RI.json",
+      "facilities": 71
+    },
+    {
+      "state": "HI",
+      "file": "HI.json",
+      "facilities": 43
+    },
+    {
+      "state": "AR",
+      "file": "AR.json",
+      "facilities": 221
+    },
+    {
+      "state": "MI",
+      "file": "MI.json",
+      "facilities": 422
+    },
+    {
+      "state": "IN",
+      "file": "IN.json",
+      "facilities": 507
+    },
+    {
+      "state": "NY",
+      "file": "NY.json",
+      "facilities": 592
+    },
+    {
+      "state": "PA",
+      "file": "PA.json",
+      "facilities": 656
+    },
+    {
+      "state": "OR",
+      "file": "OR.json",
+      "facilities": 128
+    },
+    {
+      "state": "GA",
+      "file": "GA.json",
+      "facilities": 355
+    },
+    {
+      "state": "CT",
+      "file": "CT.json",
+      "facilities": 190
+    },
+    {
+      "state": "IA",
+      "file": "IA.json",
+      "facilities": 387
+    },
+    {
+      "state": "MT",
+      "file": "MT.json",
+      "facilities": 62
+    },
+    {
+      "state": "NJ",
+      "file": "NJ.json",
+      "facilities": 348
+    },
+    {
+      "state": "NH",
+      "file": "NH.json",
+      "facilities": 73
+    },
+    {
+      "state": "ME",
+      "file": "ME.json",
+      "facilities": 78
+    },
+    {
+      "state": "WV",
+      "file": "WV.json",
+      "facilities": 123
+    },
+    {
+      "state": "NM",
+      "file": "NM.json",
+      "facilities": 68
+    },
+    {
+      "state": "NE",
+      "file": "NE.json",
+      "facilities": 180
+    },
+    {
+      "state": "NC",
+      "file": "NC.json",
+      "facilities": 418
+    },
+    {
+      "state": "AL",
+      "file": "AL.json",
+      "facilities": 224
+    },
+    {
+      "state": "KY",
+      "file": "KY.json",
+      "facilities": 266
+    },
+    {
+      "state": "DE",
+      "file": "DE.json",
+      "facilities": 44
+    },
+    {
+      "state": "ND",
+      "file": "ND.json",
+      "facilities": 72
+    },
+    {
+      "state": "VA",
+      "file": "VA.json",
+      "facilities": 289
+    },
+    {
+      "state": "MD",
+      "file": "MD.json",
+      "facilities": 221
+    },
+    {
+      "state": "GU",
+      "file": "GU.json",
+      "facilities": 1
+    },
+    {
+      "state": "NV",
+      "file": "NV.json",
+      "facilities": 65
+    },
+    {
+      "state": "CO",
+      "file": "CO.json",
+      "facilities": 210
+    },
+    {
+      "state": "AZ",
+      "file": "AZ.json",
+      "facilities": 140
+    },
+    {
+      "state": "MS",
+      "file": "MS.json",
+      "facilities": 202
+    },
+    {
+      "state": "ID",
+      "file": "ID.json",
+      "facilities": 80
+    },
+    {
+      "state": "AK",
+      "file": "AK.json",
+      "facilities": 20
+    },
+    {
+      "state": "SD",
+      "file": "SD.json",
+      "facilities": 96
+    },
+    {
+      "state": "WA",
+      "file": "WA.json",
+      "facilities": 193
+    },
+    {
+      "state": "KS",
+      "file": "KS.json",
+      "facilities": 297
+    },
+    {
+      "state": "LA",
+      "file": "LA.json",
+      "facilities": 265
+    },
+    {
+      "state": "VT",
+      "file": "VT.json",
+      "facilities": 33
+    },
+    {
+      "state": "MA",
+      "file": "MA.json",
+      "facilities": 341
+    },
+    {
+      "state": "TN",
+      "file": "TN.json",
+      "facilities": 303
+    },
+    {
+      "state": "OH",
+      "file": "OH.json",
+      "facilities": 924
+    },
+    {
+      "state": "WI",
+      "file": "WI.json",
+      "facilities": 323
+    },
+    {
+      "state": "DC",
+      "file": "DC.json",
+      "facilities": 16
+    },
+    {
+      "state": "MN",
+      "file": "MN.json",
+      "facilities": 336
+    },
+    {
+      "state": "SC",
+      "file": "SC.json",
+      "facilities": 187
+    },
+    {
+      "state": "UT",
+      "file": "UT.json",
+      "facilities": 97
+    },
+    {
+      "state": "FL",
+      "file": "FL.json",
+      "facilities": 694
+    },
+    {
+      "state": "IL",
+      "file": "IL.json",
+      "facilities": 663
+    },
+    {
+      "state": "CA",
+      "file": "CA.json",
+      "facilities": 1164
+    },
+    {
+      "state": "WY",
+      "file": "WY.json",
+      "facilities": 36
+    },
+    {
+      "state": "MO",
+      "file": "MO.json",
+      "facilities": 486
+    },
+    {
+      "state": "PR",
+      "file": "PR.json",
+      "facilities": 9
+    },
+    {
+      "state": "OK",
+      "file": "OK.json",
+      "facilities": 285
+    },
+    {
+      "state": "TX",
+      "file": "TX.json",
+      "facilities": 1177
+    }
+  ]
+}
