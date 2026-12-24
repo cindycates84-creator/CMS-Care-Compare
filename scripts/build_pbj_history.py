@@ -3,9 +3,9 @@ root=pathlib.Path(__file__).resolve().parents[1]/'data/public-history';sources=j
 def run(s):
  period=s['period'][0];start=period['startDate'];p=root/'pbj'/(start+'.json');p.parent.mkdir(exist_ok=True)
  if p.exists():return json.loads(p.read_text())['source']
- response=urllib.request.urlopen(s['url'],timeout=180);reader=csv.DictReader(io.TextIOWrapper(response,encoding='utf-8-sig'));agg={};n=0
+ response=urllib.request.urlopen(s['url'],timeout=180);reader=csv.DictReader(io.TextIOWrapper(response,encoding='cp1252'));agg={};n=0
  for r in reader:
-  r={k.upper():v for k,v in r.items()};ccn=r['PROVNUM'];assert len(ccn)==6
+  r={k.removeprefix('ï»¿').upper():v for k,v in r.items()};ccn=r['PROVNUM'];assert len(ccn)==6
   day=r['WORKDATE'];dt=datetime.datetime.fromisoformat(day[:10]) if '-' in day else datetime.datetime.strptime(day[:8],'%Y%m%d')
   assert start<=dt.strftime('%Y-%m-%d')<=period['endDate']
   a=agg.setdefault(ccn,{'days':0,'census_sum':0.,'weekend_days':0,'weekend_census_sum':0.,'hours':{},'weekend_hours':{}});a['days']+=1;n+=1
