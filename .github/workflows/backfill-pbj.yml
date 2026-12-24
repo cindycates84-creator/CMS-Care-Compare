@@ -1,0 +1,34 @@
+name: Backfill public PBJ staffing history
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/backfill-pbj.yml'
+permissions:
+  contents: write
+concurrency:
+  group: pbj-history-backfill
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download and validate public CMS staffing sources
+        run: python scripts/build_pbj_history.py
+      - name: Build validated quarter tables
+        run: python scripts/compact_pbj_history.py
+      - name: Commit completed public imports
+        run: |
+          git config user.name "CMS Public Data Import"
+          git config user.email "cms-public-data@users.noreply.github.com"
+          git add data/public-history/pbj-quarterly data/public-history/pbj-import.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Backfill public PBJ nursing staffing history"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
